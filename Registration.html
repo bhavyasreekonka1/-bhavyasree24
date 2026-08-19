@@ -1,0 +1,73 @@
+!DOCTYPE html 
+html 
+  
+head 
+    titleRegistration Formtitle 
+    link rel=stylesheet 
+          href=style.css 
+head 
+  
+body 
+    div class=main 
+        h1GeeksforGeeksh1 
+        form action= 
+            label for=firstFirst Namelabel 
+            input type=text id=first 
+                   name=first 
+                   placeholder=Enter your first name required 
+  
+            label for=lastLast Namelabel 
+            input type=text id=last 
+                   name=last 
+                   placeholder=Enter your last name required 
+  
+            label for=emailEmaillabel 
+            input type=email id=email 
+                   name=email 
+                   placeholder=Enter your email required 
+  
+            label for=dobDate of Birthlabel 
+            input type=date 
+                   id=dob name=dob 
+                   placeholder=Enter your DOB required 
+  
+            label for=passwordPasswordlabel 
+            input type=password id=password 
+                   name=password
+                   placeholder=Enter your password
+                   pattern= 
+                   ^(=.d)(=.[a-zA-Z])(=.[^a-zA-Z0-9])S{8,}$ required                    
+                   title=Password must contain at least one number,  
+                       one alphabet, one symbol, and be at  
+                       least 8 characters long 
+  
+            label for=repasswordRe-type Passwordlabel 
+            input type=password id=repassword 
+                   name=repassword 
+                   placeholder=Re-Enter your password required 
+            span id=passspan 
+  
+            label for=mobileContactlabel 
+            input type=text id=mobile 
+                   name=mobile 
+                   placeholder=Enter your Mobile Number required 
+                   maxlength=10 
+  
+            label for=genderGenderlabel 
+            select id=gender name=gender required 
+                option value=maleMaleoption 
+                option value=femaleFemaleoption 
+                option value=otherOtheroption 
+            select 
+  
+            div class=wrap 
+                button type=submit onclick=solve() 
+                  Submit 
+                  button 
+            div 
+        form 
+    div 
+    script src=script.jsscript 
+body 
+  
+html
